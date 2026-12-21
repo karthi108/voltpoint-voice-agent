@@ -1,0 +1,66 @@
+{
+  "dataset": "VOLTPOINT dummy backend v1",
+  "is_synthetic": true,
+  "notice": "Invented data shaped like VOLTPOINT systems (CPMS status, tariffs, app accounts, sessions, maintenance). Customers, sessions, incidents and the three demo stations (Franconville, Ermont, Sannois) are invented. Real VOLTPOINT stations come from voltpoint_stations_irve.json (national IRVE register). Phone numbers use the ARCEP range reserved for fiction (06 39 98 xx xx); emails use example.com.",
+  "currency": "EUR",
+  "voice_home_station": "VPT-FR-95130-01",
+  "voice_cluster_radius_km": 5,
+  "stations": [
+    {
+      "id": "VPT-FR-95130-01", "name": "Franconville", "aliases": ["franconville"], "demo": true,
+      "network": "VoltPoint", "country": "FR", "city": "Franconville", "postcode": "95130",
+      "site": "Shopping centre car park, level 0", "lat": 48.9890, "lon": 2.2280,
+      "opening_hours": "24/7", "payment": ["app", "webapp_qr", "rfid", "roaming"],
+      "tariff": {"energy_eur_per_kwh": "0.55", "session_fee_eur": "0.00", "idle_fee_eur_per_min": "0.10", "idle_fee_after_min": 180, "preauth_app_eur": "30.00", "preauth_terminal_eur": null},
+      "connectors": [
+        {"evse_id": "FR*VPT*E9513001*1", "number": 1, "standard": "Type 2", "current": "AC", "power_kw": 22, "status": "Available", "status_minutes_ago": 1, "error_code": null},
+        {"evse_id": "FR*VPT*E9513001*2", "number": 2, "standard": "Type 2", "current": "AC", "power_kw": 22, "status": "Faulted", "status_minutes_ago": 1, "error_code": "GroundFailure"}
+      ]
+    },
+    {
+      "id": "VPT-FR-95120-01", "name": "Ermont", "aliases": ["ermont"], "demo": true,
+      "network": "VoltPoint", "country": "FR", "city": "Ermont", "postcode": "95120",
+      "site": "Station forecourt", "lat": 48.9890, "lon": 2.2691,
+      "opening_hours": "24/7", "payment": ["app", "webapp_qr", "rfid", "card_terminal", "roaming"],
+      "tariff": {"energy_eur_per_kwh": "0.49", "session_fee_eur": "0.00", "idle_fee_eur_per_min": "0.20", "idle_fee_after_min": 45, "preauth_app_eur": "30.00", "preauth_terminal_eur": "49.00"},
+      "connectors": [
+        {"evse_id": "FR*VPT*E9512001*1", "number": 1, "standard": "CCS", "current": "DC", "power_kw": 50, "status": "Available", "status_minutes_ago": 1, "error_code": null},
+        {"evse_id": "FR*VPT*E9512001*2", "number": 2, "standard": "CCS", "current": "DC", "power_kw": 50, "status": "Available", "status_minutes_ago": 1, "error_code": null}
+      ]
+    },
+    {
+      "id": "VPT-FR-95110-01", "name": "Sannois", "aliases": ["sannois"], "demo": true,
+      "network": "VoltPoint", "country": "FR", "city": "Sannois", "postcode": "95110",
+      "site": "Retail park, near the entrance", "lat": 48.9590, "lon": 2.2692,
+      "opening_hours": "24/7", "payment": ["app", "webapp_qr", "rfid", "card_terminal", "roaming"],
+      "tariff": {"energy_eur_per_kwh": "0.59", "session_fee_eur": "0.00", "idle_fee_eur_per_min": "0.20", "idle_fee_after_min": 45, "preauth_app_eur": "30.00", "preauth_terminal_eur": "49.00"},
+      "connectors": [
+        {"evse_id": "FR*VPT*E9511001*1", "number": 1, "standard": "CCS", "current": "DC", "power_kw": 150, "status": "Available", "status_minutes_ago": 1, "error_code": null},
+        {"evse_id": "FR*VPT*E9511001*2", "number": 2, "standard": "Type 2", "current": "AC", "power_kw": 22, "status": "Faulted", "status_minutes_ago": 1, "error_code": "HighTemperature"}
+      ]
+    }
+  ],
+  "customers": [
+    {"id": "CUST-0001", "first_name": "Camille", "last_name": "Martin", "phone": "+33639980001", "email": "camille.martin@example.com", "language": "fr", "customer_type": "Customer B2C", "app_account": true, "rfid_badge": null, "payment_method": "card_on_file", "account_status": "active"},
+    {"id": "CUST-0002", "first_name": "Thomas", "last_name": "Bernard", "phone": "+33639980002", "email": "thomas.bernard@example.com", "language": "fr", "customer_type": "Customer B2C", "app_account": true, "rfid_badge": "VPT-RFID-000231", "payment_method": "card_on_file", "account_status": "active"},
+    {"id": "CUST-0003", "first_name": "Sarah", "last_name": "Leroy", "phone": "+33639980003", "email": "sarah.leroy@example.com", "language": "en", "customer_type": "Customer B2C", "app_account": true, "rfid_badge": null, "payment_method": "card_on_file", "account_status": "blocked_payment"},
+    {"id": "CUST-0004", "first_name": "Lucas", "last_name": "Moreau", "phone": "+33639980004", "email": "lucas.moreau@example.com", "language": "fr", "customer_type": "Customer B2C", "app_account": false, "rfid_badge": null, "payment_method": "none", "account_status": "active"},
+    {"id": "CUST-0005", "first_name": "Julie", "last_name": "Petit", "phone": "+33639980005", "email": "julie.petit@example.com", "language": "fr", "customer_type": "Customer B2B", "app_account": true, "rfid_badge": "VPT-RFID-000877", "payment_method": "company_account", "account_status": "active"},
+    {"id": "CUST-0006", "first_name": "Daniel", "last_name": "Roux", "phone": "+33639980006", "email": "daniel.roux@example.com", "language": "en", "customer_type": "Customer B2C", "app_account": true, "rfid_badge": null, "payment_method": "card_on_file", "account_status": "unverified_sms"}
+  ],
+  "sessions": [
+    {"id": "SES-DUMMY-1001", "customer_id": "CUST-0001", "station_id": "VPT-FR-95130-01", "evse_id": "FR*VPT*E9513001*2", "auth_method": "app", "started_hours_ago": 0.3, "duration_min": 0, "kwh": "0.00", "amount_eur": "0.00", "status": "failed_to_start", "failure_code": "GroundFailure", "preauth": {"amount_eur": "30.00", "state": "released", "release_days": 0}, "invoice_id": null},
+    {"id": "SES-DUMMY-1002", "customer_id": "CUST-0001", "station_id": "VPT-FR-95130-01", "evse_id": "FR*VPT*E9513001*1", "auth_method": "app", "started_hours_ago": 50, "duration_min": 95, "kwh": "18.40", "amount_eur": "10.12", "status": "completed", "failure_code": null, "preauth": {"amount_eur": "30.00", "state": "captured", "release_days": 0}, "invoice_id": "INV-DUMMY-5001"},
+    {"id": "SES-DUMMY-1003", "customer_id": "CUST-0002", "station_id": "VPT-FR-95120-01", "evse_id": "FR*VPT*E9512001*1", "auth_method": "card_terminal", "started_hours_ago": 20, "duration_min": 0, "kwh": "0.00", "amount_eur": "0.00", "status": "failed_to_start", "failure_code": "EVCommunicationError", "preauth": {"amount_eur": "49.00", "state": "held", "release_days": 1}, "invoice_id": null},
+    {"id": "SES-DUMMY-1004", "customer_id": "CUST-0002", "station_id": "VPT-FR-95110-01", "evse_id": "FR*VPT*E9511001*1", "auth_method": "rfid", "started_hours_ago": 120, "duration_min": 28, "kwh": "41.70", "amount_eur": "24.60", "status": "completed", "failure_code": null, "preauth": null, "invoice_id": "INV-DUMMY-5002"},
+    {"id": "SES-DUMMY-1005", "customer_id": "CUST-0003", "station_id": "FRVPTPTAV01", "evse_id": "FRVPTETAV011", "auth_method": "app", "started_hours_ago": 0.3, "duration_min": 18, "kwh": "25.90", "amount_eur": "13.21", "status": "charging", "failure_code": null, "preauth": {"amount_eur": "30.00", "state": "held", "release_days": 0}, "invoice_id": null},
+    {"id": "SES-DUMMY-1006", "customer_id": "CUST-0004", "station_id": "FRVPTPLUZ02", "evse_id": "FRVPTELUZ021", "auth_method": "webapp_qr", "started_hours_ago": 0.6, "duration_min": 35, "kwh": "6.20", "amount_eur": "2.42", "status": "charging", "failure_code": null, "preauth": {"amount_eur": "29.00", "state": "held", "release_days": 0}, "invoice_id": null},
+    {"id": "SES-DUMMY-1007", "customer_id": "CUST-0005", "station_id": "FRVPTPPRO03", "evse_id": "FRVPTEPRO031", "auth_method": "rfid", "started_hours_ago": 0.2, "duration_min": 12, "kwh": "38.90", "amount_eur": "25.29", "status": "charging", "failure_code": null, "preauth": null, "invoice_id": null},
+    {"id": "SES-DUMMY-1008", "customer_id": "CUST-0006", "station_id": "VPT-FR-95110-01", "evse_id": "FR*VPT*E9511001*2", "auth_method": "app", "started_hours_ago": 3, "duration_min": 14, "kwh": "2.10", "amount_eur": "1.24", "status": "stopped_by_station", "failure_code": "HighTemperature", "preauth": {"amount_eur": "30.00", "state": "captured", "release_days": 0}, "invoice_id": "INV-DUMMY-5003"},
+    {"id": "SES-DUMMY-1009", "customer_id": "CUST-0003", "station_id": "VPT-FR-95120-01", "evse_id": "FR*VPT*E9512001*2", "auth_method": "app", "started_hours_ago": 72, "duration_min": 0, "kwh": "0.00", "amount_eur": "0.00", "status": "failed_to_start", "failure_code": "PaymentRefused", "preauth": null, "invoice_id": null}
+  ],
+  "incidents": [
+    {"id": "INC-DUMMY-0001", "station_id": "VPT-FR-95130-01", "evse_id": "FR*VPT*E9513001*2", "category": "Charger faulted", "opened_hours_ago": 26, "status": "open", "maintenance_ticket": "MAINT-DUMMY-0001", "customer_message": "A technician visit is planned. No date is confirmed yet."},
+    {"id": "INC-DUMMY-0002", "station_id": "VPT-FR-95110-01", "evse_id": "FR*VPT*E9511001*2", "category": "Charger faulted", "opened_hours_ago": 3, "status": "open", "maintenance_ticket": "MAINT-DUMMY-0002", "customer_message": "The charger stopped because it overheated. It is being checked remotely."}
+  ]
+}

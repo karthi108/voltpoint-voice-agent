@@ -1,0 +1,266 @@
+{
+  "source": "Fictional VoltPoint support KB (portfolio demo data)",
+  "data_source": "local://voltpoint-kb",
+  "gate": "Status = Publié AND IA contains Voice-ready",
+  "snapshot_taken": "2026-12-01",
+  "taken_by": "hand-written demo data",
+  "extraction_rule": "Caller-safe sections only.",
+  "articles": [
+    {
+      "kbc_id": "KBC-1",
+      "notion_id": "4eddcfdbad4e17cc52ca6629686aeb58",
+      "title": "APP VOLTPOINT - Problème de démarrage de charge",
+      "status": "Publié",
+      "ia": [
+        "Voice-ready"
+      ],
+      "language": "EN",
+      "updated_at": "2026-12-01T10:00:00Z",
+      "verified_on": "2026-12-01",
+      "call_reasons": [
+        "1.4",
+        "1.17",
+        "4.6.3"
+      ],
+      "keywords": [
+        "app",
+        "application",
+        "appli",
+        "sms code",
+        "login",
+        "badge",
+        "retry",
+        "won't start",
+        "unable to start",
+        "qr code",
+        "rien ne démarre"
+      ],
+      "summary": "The driver cannot start a charge from the VoltPoint app or with a VoltPoint badge. Find the cause first: account or login, badge, app outage, payment, or a request sent without the charge starting.",
+      "questions": [
+        "Are you using the app or a badge?",
+        "Did the app show an error message?",
+        "Which charge point number are you at?"
+      ],
+      "causes": [
+        "Login problem: log out and back in with the SMS code.",
+        "Badge not recognised: hold it flat on the reader for two seconds.",
+        "App not responding: scan the charge point's QR code with the phone camera instead.",
+        "For account questions the customer can write to support@voltpoint.com."
+      ],
+      "say_to_caller": [
+        "Let's check this together, one step at a time.",
+        "You can also scan the QR code on the charge point with your phone camera."
+      ],
+      "never": [
+        "Never promise a refund.",
+        "Never say the charge point is broken without live data."
+      ],
+      "voice_opening": "I can help you start your charge. Are you using the app or a badge?",
+      "escalate_when": "Nothing works after two tries, or the customer reports a payment taken without a charge."
+    },
+    {
+      "kbc_id": "KBC-2",
+      "notion_id": "dc7c3eb601fc20906769131fa4c3dd28",
+      "title": "WEBAPP GREENWAY - Problème de démarrage de charge",
+      "status": "Publié",
+      "ia": [
+        "Voice-ready"
+      ],
+      "language": "EN",
+      "updated_at": "2026-12-01T10:00:00Z",
+      "verified_on": "2026-12-01",
+      "call_reasons": [
+        "1.5"
+      ],
+      "keywords": [
+        "greenway",
+        "web app",
+        "webapp",
+        "browser",
+        "partner page",
+        "qr code page"
+      ],
+      "summary": "The driver opened the partner web page from the QR code and the charge does not start.",
+      "questions": [
+        "Did the page ask for card details?",
+        "Did you get a confirmation on the page?"
+      ],
+      "causes": [
+        "Card hold refused: try another card.",
+        "Page timed out: scan the QR code again."
+      ],
+      "say_to_caller": [
+        "Please scan the QR code again and follow the page to the end."
+      ],
+      "never": [
+        "Never ask for full card numbers."
+      ],
+      "voice_opening": "Let's get your charge started from the web page.",
+      "escalate_when": "The page shows an error twice in a row."
+    },
+    {
+      "kbc_id": "KBC-3",
+      "notion_id": "a2695d30c60f60b9b976a6e1024d1ae5",
+      "title": "INTEROPÉRABILITÉ - Démarrage ou Arrêt impossible",
+      "status": "Publié",
+      "ia": [
+        "Voice-ready"
+      ],
+      "language": "EN",
+      "updated_at": "2026-12-01T10:00:00Z",
+      "verified_on": "2026-12-01",
+      "call_reasons": [
+        "1.6",
+        "2.6"
+      ],
+      "keywords": [
+        "roaming",
+        "chargemap",
+        "shell recharge",
+        "other operator",
+        "emsp",
+        "partner card",
+        "mon badge shell"
+      ],
+      "summary": "The driver uses a card or app from another mobility provider and cannot start or stop a charge.",
+      "questions": [
+        "Which provider's card or app are you using?",
+        "Is it a start or a stop problem?"
+      ],
+      "causes": [
+        "The provider's card is not accepted here: use the VoltPoint app or the QR code.",
+        "Stop problem: stop from the provider's app, or unplug on the car side if the car allows it."
+      ],
+      "say_to_caller": [
+        "Your provider handles your account; we can help at the charge point."
+      ],
+      "never": [
+        "Never claim to see the provider's account."
+      ],
+      "voice_opening": "Which provider's card or app are you using?",
+      "escalate_when": "The charge cannot be stopped at all."
+    },
+    {
+      "kbc_id": "KBC-30",
+      "notion_id": "5c26695e6d4f821be5a52a5535d7b80a",
+      "title": "Interopérabilité : comment ça marche (eMSP, roaming)",
+      "status": "Publié",
+      "ia": [
+        "Voice-ready"
+      ],
+      "language": "EN",
+      "updated_at": "2026-12-01T10:00:00Z",
+      "verified_on": "2026-12-01",
+      "call_reasons": [
+        "3.5"
+      ],
+      "keywords": [
+        "interoperability",
+        "roaming",
+        "which cards",
+        "accepted cards",
+        "emsp"
+      ],
+      "summary": "Explains that cards and apps from partner mobility providers can be used on VoltPoint chargers.",
+      "questions": [
+        "Which provider do you have?"
+      ],
+      "causes": [
+        "Most major providers are accepted; the price is the provider's own."
+      ],
+      "say_to_caller": [
+        "You can use most partner cards; your provider sets the price you pay."
+      ],
+      "never": [
+        "Never quote another provider's price."
+      ],
+      "voice_opening": "Yes, many partner cards work on our chargers.",
+      "escalate_when": "The customer disputes a price billed by their provider."
+    },
+    {
+      "kbc_id": "KBC-17",
+      "notion_id": "6ed7d336705883d0eec33b9520aa38c7",
+      "title": "TPE - Paiement refusé",
+      "status": "Publié",
+      "ia": [
+        "Voice-ready"
+      ],
+      "language": "EN",
+      "updated_at": "2026-12-01T10:00:00Z",
+      "verified_on": "2026-12-01",
+      "call_reasons": [
+        "1.3"
+      ],
+      "keywords": [
+        "card terminal",
+        "terminal",
+        "contactless",
+        "payment refused",
+        "card refused",
+        "tpe"
+      ],
+      "summary": "The payment terminal on the charger refuses the bank card.",
+      "questions": [
+        "Did the terminal show a message?",
+        "Did you try contactless or insert the card?"
+      ],
+      "causes": [
+        "Contactless limit: insert the card instead.",
+        "Card refused by the bank: try another card or the app."
+      ],
+      "say_to_caller": [
+        "Please try inserting the card, or use the app with the QR code."
+      ],
+      "never": [
+        "Never ask for the card number or PIN."
+      ],
+      "voice_opening": "Let's sort out the payment. What did the terminal display?",
+      "escalate_when": "Money was taken but no charge started."
+    },
+    {
+      "kbc_id": "KBC-9",
+      "notion_id": "dce9eb189a8632507c336410e06e7324",
+      "title": "Ordre de branchement : la bonne séquence",
+      "status": "À valider",
+      "ia": [
+        "À préparer"
+      ],
+      "language": "EN",
+      "updated_at": "2026-12-01T10:00:00Z",
+      "verified_on": "2026-12-01",
+      "call_reasons": [
+        "1.21"
+      ],
+      "keywords": [
+        "plug",
+        "plug in",
+        "first time",
+        "which order",
+        "how do i connect",
+        "connect the charger",
+        "sequence",
+        "branchement"
+      ],
+      "summary": "How to start a charge in the right order: choose the charge point in the app or scan its QR code, start the charge, then plug in within 120 seconds; unplug on the vehicle side first at the end.",
+      "questions": [
+        "Have you already validated the request in the app?",
+        "Is the cable plugged in?"
+      ],
+      "causes": [
+        "Plugged in too late: the request expires after 120 seconds; start again.",
+        "Some fast chargers ask you to plug in first: follow the screen on the charger."
+      ],
+      "say_to_caller": [
+        "Choose the charge point in the app or scan its QR code, start the charge, then plug in when asked.",
+        "At the end, unplug on the vehicle side first."
+      ],
+      "never": [
+        "Never recite every step at once.",
+        "Never give universal light colours."
+      ],
+      "voice_opening": "I'll guide you. Have you already validated the request in the app?",
+      "escalate_when": "The charge still doesn't start after a correct sequence.",
+      "pilot_approval": "Approved for the prototype by the project owner before final review."
+    }
+  ]
+}
