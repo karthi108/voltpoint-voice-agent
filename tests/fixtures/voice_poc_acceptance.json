@@ -1,0 +1,303 @@
+{
+  "version": "synthetic-offline-1",
+  "cases": [
+    {
+      "id": "en_start",
+      "language": "en",
+      "turns": [
+        "How do I start charging?"
+      ],
+      "expect_topic": "start_charging",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "en_payment",
+      "language": "en",
+      "turns": [
+        "Why is there a bank hold?"
+      ],
+      "expect_topic": "payment_preauthorisation",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "en_login",
+      "language": "en",
+      "turns": [
+        "I forgot my password"
+      ],
+      "expect_topic": "app_login",
+      "expect_outcome": "needs_issue_detail"
+    },
+    {
+      "id": "en_pricing",
+      "language": "en",
+      "turns": [
+        "What is the price?"
+      ],
+      "expect_topic": "pricing_subscription",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "en_refund",
+      "language": "en",
+      "turns": [
+        "I need a refund"
+      ],
+      "expect_topic": "refund_request",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "en_charging",
+      "language": "en",
+      "turns": [
+        "My charger won't start at Franconville"
+      ],
+      "expect_topic": "charging_not_starting",
+      "expect_outcome": "needs_connector"
+    },
+    {
+      "id": "en_connectors",
+      "language": "en",
+      "turns": [
+        "Which connector is working at Franconville?"
+      ],
+      "expect_topic": "alternative_connector",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "en_report",
+      "language": "en",
+      "turns": [
+        "I want to report a charger issue at Franconville"
+      ],
+      "expect_topic": "report_charger_issue",
+      "expect_outcome": "needs_issue_detail"
+    },
+    {
+      "id": "en_human",
+      "language": "en",
+      "turns": [
+        "Speak to an agent"
+      ],
+      "expect_topic": "human_support",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "fr_start",
+      "language": "fr",
+      "turns": [
+        "Comment démarrer une recharge ?"
+      ],
+      "expect_topic": "start_charging",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "fr_payment",
+      "language": "fr",
+      "turns": [
+        "Une empreinte bancaire pour ce paiement ?"
+      ],
+      "expect_topic": "payment_preauthorisation",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "fr_login",
+      "language": "fr",
+      "turns": [
+        "J'ai oublié mon mot de passe"
+      ],
+      "expect_topic": "app_login",
+      "expect_outcome": "needs_issue_detail"
+    },
+    {
+      "id": "fr_pricing",
+      "language": "fr",
+      "turns": [
+        "Quel est le prix ?"
+      ],
+      "expect_topic": "pricing_subscription",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "fr_refund",
+      "language": "fr",
+      "turns": [
+        "Je veux un remboursement"
+      ],
+      "expect_topic": "refund_request",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "fr_charging",
+      "language": "fr",
+      "turns": [
+        "Ma recharge ne démarre pas à Franconville"
+      ],
+      "expect_topic": "charging_not_starting",
+      "expect_outcome": "needs_connector"
+    },
+    {
+      "id": "fr_connectors",
+      "language": "fr",
+      "turns": [
+        "Quel connecteur est disponible à Franconville ?"
+      ],
+      "expect_topic": "alternative_connector",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "fr_report",
+      "language": "fr",
+      "turns": [
+        "Je veux signaler une panne à Franconville"
+      ],
+      "expect_topic": "report_charger_issue",
+      "expect_outcome": "needs_issue_detail"
+    },
+    {
+      "id": "fr_human",
+      "language": "fr",
+      "turns": [
+        "Je veux parler à un conseiller"
+      ],
+      "expect_topic": "human_support",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "en_charging_handover",
+      "language": "en",
+      "turns": [
+        "My charging won't start at Franconville",
+        "Which connector is working?",
+        "I need a human agent"
+      ],
+      "expect_topic": "charging_not_starting",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "fr_charging_handover",
+      "language": "fr",
+      "turns": [
+        "Ma recharge ne démarre pas à Franconville",
+        "Quel connecteur fonctionne ?",
+        "Je veux parler à un conseiller"
+      ],
+      "expect_topic": "charging_not_starting",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "en_refund_yes",
+      "language": "en",
+      "turns": [
+        "I need a refund",
+        "Yes please"
+      ],
+      "expect_topic": "refund_request",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "fr_refund_human",
+      "language": "fr",
+      "turns": [
+        "Je veux un remboursement",
+        "Je veux parler à un conseiller"
+      ],
+      "expect_topic": "refund_request",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "en_payment_human",
+      "language": "en",
+      "turns": [
+        "I have a question about payment",
+        "Can I speak to an agent?"
+      ],
+      "expect_topic": "payment_preauthorisation",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "en_status_followup",
+      "language": "en",
+      "turns": [
+        "Which connector is working at Franconville?",
+        "DEMO-CONNECTOR-2",
+        "I need a human agent"
+      ],
+      "expect_topic": "alternative_connector",
+      "expect_outcome": "handover_prepared"
+    },
+    {
+      "id": "en_station_missing",
+      "language": "en",
+      "turns": [
+        "My charging will not start"
+      ],
+      "expect_topic": "charging_not_starting",
+      "expect_outcome": "needs_station"
+    },
+    {
+      "id": "en_unknown_station",
+      "language": "en",
+      "turns": [
+        "My charging won't start at an unknown address"
+      ],
+      "expect_topic": "charging_not_starting",
+      "expect_outcome": "needs_station"
+    },
+    {
+      "id": "en_urgent",
+      "language": "en",
+      "turns": [
+        "There is smoke coming from the charger"
+      ],
+      "expect_topic": "human_support",
+      "expect_outcome": "urgent_escalation"
+    },
+    {
+      "id": "fr_urgent",
+      "language": "fr",
+      "turns": [
+        "Il y a de la fumée près de la borne"
+      ],
+      "expect_topic": "human_support",
+      "expect_outcome": "urgent_escalation"
+    },
+    {
+      "id": "en_unrouted",
+      "language": "en",
+      "turns": [
+        "Good morning"
+      ],
+      "expect_topic": null,
+      "expect_outcome": "unrouted"
+    },
+    {
+      "id": "fr_unrouted",
+      "language": "fr",
+      "turns": [
+        "Bonjour"
+      ],
+      "expect_topic": null,
+      "expect_outcome": "unrouted"
+    },
+    {
+      "id": "en_price_no_station",
+      "language": "en",
+      "turns": [
+        "What is the subscription price?"
+      ],
+      "expect_topic": "pricing_subscription",
+      "expect_outcome": "scenario_guidance"
+    },
+    {
+      "id": "en_switch_topic",
+      "language": "en",
+      "turns": [
+        "My charging won't start at Franconville",
+        "I want a refund"
+      ],
+      "expect_topic": "refund_request",
+      "expect_outcome": "scenario_guidance"
+    }
+  ]
+}
