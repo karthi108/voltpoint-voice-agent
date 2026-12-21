@@ -1,0 +1,867 @@
+{
+ "dataset": "Fictional VoltPoint stations (portfolio demo data)",
+ "is_synthetic": true,
+ "source": {
+  "name": "Hand-written demo data",
+  "licence": "MIT (demo data)",
+  "operators": [
+   "VoltPoint"
+  ]
+ },
+ "notice": "Invented stations in real towns. No live status: connectors are Unknown until the CPMS answers.",
+ "station_count": 8,
+ "connector_count": 55,
+ "stations": [
+  {
+   "id": "FRVPTPTAV01",
+   "name": "Greenway Market Taverny",
+   "register_name": "Greenway Market - Taverny",
+   "place": "Taverny",
+   "network": "VoltPoint",
+   "country": "FR",
+   "city": "Taverny",
+   "postcode": "95150",
+   "address": "1 Rue de l'Exemple, 95150 Taverny",
+   "site": "Car park",
+   "lat": 49.027,
+   "lon": 2.221,
+   "opening_hours": "24/7",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming",
+    "card_terminal"
+   ],
+   "access": "Free access",
+   "tariff": {
+    "energy_eur_per_kwh": "0.39",
+    "energy_max_eur_per_kwh": "0.51",
+    "session_fee_eur": "0.00",
+    "idle_fee_eur_per_min": null,
+    "idle_fee_after_min": null,
+    "preauth_app_eur": null,
+    "preauth_terminal_eur": null
+   },
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTETAV011",
+     "number": 1,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTETAV012",
+     "number": 2,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTETAV013",
+     "number": 3,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 50,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTETAV014",
+     "number": 4,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 50,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPLUZ02",
+   "name": "Greenway Market Luzarches",
+   "register_name": "Greenway Market - Luzarches",
+   "place": "Luzarches",
+   "network": "VoltPoint",
+   "country": "FR",
+   "city": "Luzarches",
+   "postcode": "95270",
+   "address": "1 Rue de l'Exemple, 95270 Luzarches",
+   "site": "Car park",
+   "lat": 49.113,
+   "lon": 2.422,
+   "opening_hours": "07:00-22:00",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming",
+    "card_terminal"
+   ],
+   "access": "Free access",
+   "tariff": {
+    "energy_eur_per_kwh": "0.39",
+    "energy_max_eur_per_kwh": null,
+    "session_fee_eur": "0.00",
+    "idle_fee_eur_per_min": null,
+    "idle_fee_after_min": null,
+    "preauth_app_eur": null,
+    "preauth_terminal_eur": null
+   },
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELUZ021",
+     "number": 1,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELUZ022",
+     "number": 2,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELUZ023",
+     "number": 3,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELUZ024",
+     "number": 4,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPPRO03",
+   "name": "Autohall Provins",
+   "register_name": "Autohall - Provins",
+   "place": "Provins",
+   "network": "Powered by VoltPoint",
+   "country": "FR",
+   "city": "Provins",
+   "postcode": "77160",
+   "address": "1 Rue de l'Exemple, 77160 Provins",
+   "site": "Car park",
+   "lat": 48.56,
+   "lon": 3.299,
+   "opening_hours": "Mo-Fr 08:00-19:00",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming"
+   ],
+   "access": "Free access",
+   "tariff": null,
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEPRO031",
+     "number": 1,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEPRO032",
+     "number": 2,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPHER04",
+   "name": "Lakeside Park Herblay",
+   "register_name": "Lakeside Park - Herblay",
+   "place": "Herblay",
+   "network": "VoltPoint",
+   "country": "FR",
+   "city": "Herblay",
+   "postcode": "95220",
+   "address": "1 Rue de l'Exemple, 95220 Herblay",
+   "site": "Car park",
+   "lat": 48.99,
+   "lon": 2.165,
+   "opening_hours": "24/7",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming"
+   ],
+   "access": "Free access",
+   "tariff": null,
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER041",
+     "number": 1,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER042",
+     "number": 2,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER043",
+     "number": 3,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER044",
+     "number": 4,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER045",
+     "number": 5,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER046",
+     "number": 6,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER047",
+     "number": 7,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER048",
+     "number": 8,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER049",
+     "number": 9,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0410",
+     "number": 10,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0411",
+     "number": 11,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0412",
+     "number": 12,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0413",
+     "number": 13,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0414",
+     "number": 14,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0415",
+     "number": 15,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0416",
+     "number": 16,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0417",
+     "number": 17,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0418",
+     "number": 18,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0419",
+     "number": 19,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0420",
+     "number": 20,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0421",
+     "number": 21,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEHER0422",
+     "number": 22,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPCER05",
+   "name": "Riverside Mall Cergy",
+   "register_name": "Riverside Mall - Cergy",
+   "place": "Cergy",
+   "network": "VoltPoint",
+   "country": "FR",
+   "city": "Cergy",
+   "postcode": "95000",
+   "address": "1 Rue de l'Exemple, 95000 Cergy",
+   "site": "Car park",
+   "lat": 49.036,
+   "lon": 2.063,
+   "opening_hours": "24/7",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming",
+    "card_terminal"
+   ],
+   "access": "Free access",
+   "tariff": {
+    "energy_eur_per_kwh": "0.45",
+    "energy_max_eur_per_kwh": "0.59",
+    "session_fee_eur": "0.00",
+    "idle_fee_eur_per_min": null,
+    "idle_fee_after_min": null,
+    "preauth_app_eur": null,
+    "preauth_terminal_eur": null
+   },
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER051",
+     "number": 1,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER052",
+     "number": 2,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER053",
+     "number": 3,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER054",
+     "number": 4,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 150,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER055",
+     "number": 5,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER056",
+     "number": 6,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER057",
+     "number": 7,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTECER058",
+     "number": 8,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPPON06",
+   "name": "Hyperfresh Pontoise",
+   "register_name": "Hyperfresh - Pontoise",
+   "place": "Pontoise",
+   "network": "Powered by VoltPoint",
+   "country": "FR",
+   "city": "Pontoise",
+   "postcode": "95300",
+   "address": "1 Rue de l'Exemple, 95300 Pontoise",
+   "site": "Car park",
+   "lat": 49.051,
+   "lon": 2.101,
+   "opening_hours": "08:00-21:00",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming",
+    "card_terminal"
+   ],
+   "access": "Free access",
+   "tariff": {
+    "energy_eur_per_kwh": "0.42",
+    "energy_max_eur_per_kwh": null,
+    "session_fee_eur": "0.00",
+    "idle_fee_eur_per_min": null,
+    "idle_fee_after_min": null,
+    "preauth_app_eur": null,
+    "preauth_terminal_eur": null
+   },
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEPON061",
+     "number": 1,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEPON062",
+     "number": 2,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEPON063",
+     "number": 3,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEPON064",
+     "number": 4,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPLYO07",
+   "name": "Station Plaza Lyon",
+   "register_name": "Station Plaza - Lyon",
+   "place": "Lyon",
+   "network": "VoltPoint",
+   "country": "FR",
+   "city": "Lyon",
+   "postcode": "69003",
+   "address": "1 Rue de l'Exemple, 69003 Lyon",
+   "site": "Car park",
+   "lat": 45.76,
+   "lon": 4.859,
+   "opening_hours": "24/7",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming",
+    "card_terminal"
+   ],
+   "access": "Free access",
+   "tariff": {
+    "energy_eur_per_kwh": "0.49",
+    "energy_max_eur_per_kwh": "0.59",
+    "session_fee_eur": "0.00",
+    "idle_fee_eur_per_min": null,
+    "idle_fee_after_min": null,
+    "preauth_app_eur": null,
+    "preauth_terminal_eur": null
+   },
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELYO071",
+     "number": 1,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 300,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELYO072",
+     "number": 2,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 300,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELYO073",
+     "number": 3,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 300,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELYO074",
+     "number": 4,
+     "standard": "CCS",
+     "current": "DC",
+     "power_kw": 300,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTELYO075",
+     "number": 5,
+     "standard": "CHAdeMO",
+     "current": "DC",
+     "power_kw": 50,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  },
+  {
+   "id": "FRVPTPMAR08",
+   "name": "Old Port Car Park Marseille",
+   "register_name": "Old Port Car Park - Marseille",
+   "place": "Marseille",
+   "network": "VoltPoint",
+   "country": "FR",
+   "city": "Marseille",
+   "postcode": "13002",
+   "address": "1 Rue de l'Exemple, 13002 Marseille",
+   "site": "Car park",
+   "lat": 43.298,
+   "lon": 5.366,
+   "opening_hours": "24/7",
+   "payment": [
+    "app",
+    "webapp_qr",
+    "roaming",
+    "card_terminal"
+   ],
+   "access": "Free access",
+   "tariff": {
+    "energy_eur_per_kwh": "0.47",
+    "energy_max_eur_per_kwh": null,
+    "session_fee_eur": "0.00",
+    "idle_fee_eur_per_min": null,
+    "idle_fee_after_min": null,
+    "preauth_app_eur": null,
+    "preauth_terminal_eur": null
+   },
+   "connectors": [
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEMAR081",
+     "number": 1,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEMAR082",
+     "number": 2,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEMAR083",
+     "number": 3,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEMAR084",
+     "number": 4,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEMAR085",
+     "number": 5,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    },
+    {
+     "energy_eur_per_kwh": null,
+     "evse_id": "FRVPTEMAR086",
+     "number": 6,
+     "standard": "Type 2",
+     "current": "AC",
+     "power_kw": 22,
+     "status": "Unknown",
+     "status_minutes_ago": null,
+     "error_code": null
+    }
+   ]
+  }
+ ]
+}
