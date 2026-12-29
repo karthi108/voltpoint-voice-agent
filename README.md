@@ -1,5 +1,7 @@
 # VoltPoint voice agent
 
+> Customer support prototype from my internship, with fictional data. For my live voice project, see [Allô Paris](https://github.com/karthi108/allo-paris).
+
 A voice AI customer-support agent for an EV-charging network, plus a written assistant for
 support staff. **VoltPoint is a fictional company**: all stations, customers, sessions and
 knowledge-base articles in this repository are invented demo data.
